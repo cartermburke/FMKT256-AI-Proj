@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-30",
-  "updated_at": "2026-12-01T11:07:46Z",
+  "as_of": "2026-12-01",
+  "updated_at": "2026-12-02T17:45:48Z",
   "stale": false,
   "failures": {},
   "series": {
@@ -8,92 +8,92 @@
       "symbol": "NVDA",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "INTC": {
       "symbol": "INTC",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "PYPL": {
       "symbol": "PYPL",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "MU": {
       "symbol": "MU",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "TSLA": {
       "symbol": "TSLA",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "KO": {
       "symbol": "KO",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "XOM": {
       "symbol": "XOM",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "CRWD": {
       "symbol": "CRWD",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "DIS": {
       "symbol": "DIS",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "UBER": {
       "symbol": "UBER",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "SPY": {
       "symbol": "SPY",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "VIX": {
       "symbol": "^VIX",
       "source": "yfinance",
       "rows": 1761,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     },
     "IRX": {
       "symbol": "^IRX",
       "source": "yfinance",
       "rows": 1758,
-      "first": "2019-12-02",
-      "last": "2026-11-30"
+      "first": "2019-12-03",
+      "last": "2026-12-01"
     }
   },
   "pool": [
@@ -169,5 +169,5 @@
   "benchmark": "SPY",
   "game_years": 5,
   "repo": "cartermburke/FMKT256-AI-Proj",
-  "run_url": "https://github.com/cartermburke/FMKT256-AI-Proj/actions/runs/46633331725"
+  "run_url": "https://github.com/cartermburke/FMKT256-AI-Proj/actions/runs/46934467006"
 }
